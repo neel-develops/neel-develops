@@ -15,7 +15,7 @@
 
 <br />
 
-<img src="assets/about.webp" width="100%" alt="hello, i'm Neel. An AI developer from Pune who turns rough ideas into products people actually open twice. I build agents, automation and the apps around them: LLM features that do real work, dashboards that make data obvious, and fast, considered websites. Now: AI &amp; Digital Transformation, VSQC Pvt. Ltd. Studying: B.Tech CSE (AI &amp; Data Science), MIT-WPU. Taking on: freelance AI and full-stack builds. Based: Pune, India." />
+<img src="assets/about.webp" width="100%" alt="hello, i'm Neel. An AI developer from Pune who turns rough ideas into products people actually open twice. I build agents, automation and the apps around them: LLM features that do real work, dashboards that make data obvious, and fast, considered websites. Now: AI &amp; Digital Transformation, VSQC Pvt. Ltd. Studying: third-year Integrated B.Tech in AI &amp; Data Science, MIT-WPU. Taking on: freelance AI and full-stack builds. Based: Pune, India." />
 
 <br /><br />
 
